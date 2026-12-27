@@ -13,7 +13,7 @@ class FeedbackController
     {
         ob_start();
 
-        requireFile("../app/Views/feedback.php");
+        requireFile(dirname(__DIR__) . "/Views/feedback.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class FeedbackController
     {
         ob_start();
 
-        requireFile("../app/Models/provide_feedback.php");
+        requireFile(dirname(__DIR__) . "/Models/provide_feedback.php");
 
         $content = ob_get_clean();
 

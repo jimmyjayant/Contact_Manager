@@ -14,7 +14,7 @@ try
 }
 catch(mysqli_sql_exception $e)
 {
-    error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+    error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
     return false;
 }
 ?>

@@ -13,7 +13,7 @@ class ChangeController
     {
         ob_start();
 
-        requireFile("../app/Views/changepassword.php");
+        requireFile(dirname(__DIR__) . "/Views/changepassword.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class ChangeController
     {
         ob_start();
 
-        requireFile("../app/Models/change_user_password.php");
+        requireFile(dirname(__DIR__) . "/Models/change_user_password.php");
 
         $content = ob_get_clean();
 

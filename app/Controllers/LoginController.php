@@ -13,7 +13,7 @@ class LoginController
     {
         ob_start();
 
-        requireFile("../app/Views/login.php");
+        requireFile(dirname(__DIR__) . "/Views/login.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class LoginController
     {
         ob_start();
 
-        requireFile("../app/Models/get_user_data.php");
+        requireFile(dirname(__DIR__) . "/Models/get_user_data.php");
 
         $content = ob_get_clean();
 

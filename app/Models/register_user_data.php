@@ -1,11 +1,11 @@
 <?php
     declare(strict_types=1);
 
-    requireFile("../app/Config/Database_Connection.php");
-    requireFile('../app/Helpers/sanitize_input_helper.php');
-    requireFile("../app/Filters/validationFilters.php");
-    requireFile("../app/Filters/IsPost.php");
-    requireFile("../app/Filters/csrf.php");
+    requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
+    requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+    requireFile(dirname(__DIR__) . "/Filters/validationFilters.php");
+    requireFile(dirname(__DIR__) . "/Filters/IsPost.php");
+    requireFile(dirname(__DIR__) . "/Filters/csrf.php");
 
     ini_set("display_errors", 0);
 
@@ -68,14 +68,14 @@
         //echo $e->getMessage();
         if($e->getCode() == 1062)
         {
-            error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+            error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
             $_SESSION['register']['error'] = "Email Already Exists!";
             header("Location: register");
             exit();
         }
         else
         {
-            error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+            error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
             $_SESSION['register']['error'] = "Error Registering User. Please try again later!";
             header("Location: register");
             exit();

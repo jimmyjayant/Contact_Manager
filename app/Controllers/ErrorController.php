@@ -11,7 +11,7 @@ class ErrorController
     public function index():Response
     {
         ob_start();
-        require_once("../app/Views/404.php");
+        require_once(dirname(__DIR__) . "/Views/404.php");
         $content = ob_get_clean();
 
         $stream = Utils::streamFor($content);

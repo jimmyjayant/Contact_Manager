@@ -3,9 +3,9 @@ $GLOBALS['css'] = ["css/show.css", "css/table.css"];
 
 $GLOBALS['js'] = ["script/show.js"];
 
-requireFile('../app/Views/headerandnavbar.php');
+requireFile(dirname(__DIR__) . '/Views/headerandnavbar.php');
 
-requireFile('../app/Filters/IsLoggedIn.php');
+requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
 
 IsLoggedIn(false);
 ?>
@@ -59,4 +59,4 @@ IsLoggedIn(false);
 </div>
 </div>
 
-<?php requireFile('../app/Views/footer.php'); ?>
+<?php requireFile(dirname(__DIR__) . '/Views/footer.php'); ?>

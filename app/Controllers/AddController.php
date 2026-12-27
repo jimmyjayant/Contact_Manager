@@ -13,7 +13,7 @@ class AddController
     {
         ob_start();
 
-        requireFile("../app/Views/add.php");
+        requireFile(dirname(__DIR__) . "/Views/add.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class AddController
     {
         ob_start();
 
-        requireFile("../app/Models/add_user_contact.php");
+        requireFile(dirname(__DIR__) . "/Models/add_user_contact.php");
 
         $content = ob_get_clean();
 

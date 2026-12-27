@@ -1,6 +1,6 @@
 <?php
 
-requireFile("../app/Config/Database_Connection.php");
+requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
 
 $sql = "CREATE TABLE IF NOT EXISTS user(
 id INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY,

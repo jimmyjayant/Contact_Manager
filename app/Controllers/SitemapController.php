@@ -13,7 +13,7 @@ class SitemapController
     {
         ob_start();
 
-        requireFile("../app/Views/sitemap.php");
+        requireFile(dirname(__DIR__) . "/Views/sitemap.php");
 
         $content = ob_get_clean();
 

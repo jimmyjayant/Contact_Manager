@@ -1,14 +1,14 @@
 <?php
-    requireFile('../app/Helpers/sanitize_input_helper.php');
-    requireFile('../app/Helpers/showValidationError.php');
-    requireFile('../app/Helpers/old.php');
-    requireFile('../app/Filters/IsLoggedIn.php');
+    requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+    requireFile(dirname(__DIR__) . '/Helpers/showValidationError.php');
+    requireFile(dirname(__DIR__) . '/Helpers/old.php');
+    requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
 
     $GLOBALS['css'] = ["css/form.css", "css/add.css"];
 
     $GLOBALS['js'] = ["script/add.js"];
 
-    requireFile('../app/Views/headerandnavbar.php');
+    requireFile(dirname(__DIR__) . '/Views/headerandnavbar.php');
 
     IsLoggedIn(false);
 ?>
@@ -207,7 +207,7 @@
                         <?= showValidationError('add', 'relationship'); ?>
                     </div>
 
-                    <?php requireFile('../app/Views/customInputFields.php'); ?>
+                    <?php requireFile(dirname(__DIR__) . '/Views/customInputFields.php'); ?>
 
                     <div class="row" id="add_custom_fields_div">
                         <div class="col25">
@@ -235,5 +235,5 @@
 </div>
 </div>
 
-<?php requireFile('../app/Views/footer.php'); ?>
+<?php requireFile(dirname(__DIR__) . '/Views/footer.php'); ?>
 <?php unset($_SESSION['add']['formData']); ?>

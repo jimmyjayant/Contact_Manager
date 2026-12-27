@@ -1,10 +1,10 @@
 <?php
-    requireFile("../app/Config/Database_Connection.php");
-    requireFile('../app/Helpers/sanitize_input_helper.php');
-    requireFile("../app/Filters/validationFilters.php");
-    requireFile('../app/Filters/IsLoggedIn.php');
-    requireFile('../app/Filters/IsPost.php');
-    requireFile('../app/Filters/csrf.php');
+    requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
+    requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+    requireFile(dirname(__DIR__) . "/Filters/validationFilters.php");
+    requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
+    requireFile(dirname(__DIR__) . '/Filters/IsPost.php');
+    requireFile(dirname(__DIR__) . '/Filters/csrf.php');
 
     ini_set("display_errors", 0);
 
@@ -71,7 +71,7 @@
                     }
                     catch(mysqli_sql_exception $e)
                     {
-                        error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+                        error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
                         $_SESSION['changepassword']['error'] = "Unable to change password. Please try again later!";
                         header("Location: change");
                         exit();
@@ -87,7 +87,7 @@
     }
     catch(mysqli_sql_exception $e)
     {
-        error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+        error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
         $_SESSION['changepassword']['error'] = "Please try again later!";
         header("Location: change");
         exit();

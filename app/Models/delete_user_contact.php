@@ -1,9 +1,9 @@
 <?php
     // PHP Script for deleting contact of a logged in user
-    requireFile("../app/Config/Database_Connection.php");
-    requireFile('../app/Helpers/sanitize_input_helper.php');
-    requireFile('../app/Filters/IsLoggedIn.php');
-    requireFile('../app/Filters/IsGet.php');
+    requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
+    requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+    requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
+    requireFile(dirname(__DIR__) . '/Filters/IsGet.php');
     
     ini_set("display_errors", 0);
 
@@ -74,7 +74,7 @@
     }
     catch(mysqli_sql_exception $e)
     {
-        error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+        error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
         $data['status'] = "error";
         $data['data'] = "Database server unavailable. Please try again later!";
         $data = json_encode($data);

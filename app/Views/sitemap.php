@@ -1,9 +1,9 @@
 <?php
-requireFile('../app/Views/sessionstart.php');
+requireFile(dirname(__DIR__) . '/Views/sessionstart.php');
 
 $GLOBALS['css'] = ["css/sitemap.css"];
 
-requireFile('../app/Views/headerandnavbar.php');
+requireFile(dirname(__DIR__) . '/Views/headerandnavbar.php');
 ?>
 
 <div class="content">
@@ -39,4 +39,4 @@ requireFile('../app/Views/headerandnavbar.php');
 </div>
 </div>
 
-<?php requireFile('../app/Views/footer.php'); ?>
+<?php requireFile(dirname(__DIR__) . '/Views/footer.php'); ?>

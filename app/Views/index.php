@@ -1,7 +1,7 @@
 <?php
 $GLOBALS['css'] = ["css/index.css"];
 
-requireFile('../app/Views/headerandnavbar.php');
+requireFile(dirname(__DIR__) . '/Views/headerandnavbar.php');
 
 if(isset($_SESSION['user_token']))
 {
@@ -141,4 +141,4 @@ if(isset($_SESSION['user_token']))
 </div>
 </div>
 
-<?php requireFile('../app/Views/footer.php'); ?>
+<?php requireFile(dirname(__DIR__) . '/Views/footer.php'); ?>

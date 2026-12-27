@@ -3,9 +3,9 @@ $GLOBALS['css'] = ["css/search.css", "css/table.css"];
 
 $GLOBALS['js'] = ["script/search.js"];
 
-requireFile('../app/Views/headerandnavbar.php');
+requireFile(dirname(__DIR__) . '/Views/headerandnavbar.php');
 
-requireFile('../app/Filters/IsLoggedIn.php');
+requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
 
 IsLoggedIn(true);
 ?>
@@ -79,4 +79,4 @@ IsLoggedIn(true);
 </div>
 </div>
 
-<?php requireFile('../app/Views/footer.php'); ?>
+<?php requireFile(dirname(__DIR__) . '/Views/footer.php'); ?>

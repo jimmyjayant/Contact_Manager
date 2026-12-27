@@ -13,7 +13,7 @@ class RegisterController
     {
         ob_start();
 
-        requireFile("../app/Views/register.php");
+        requireFile(dirname(__DIR__) . "/Views/register.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class RegisterController
     {
         ob_start();
 
-        requireFile("../app/Models/register_user_data.php");
+        requireFile(dirname(__DIR__) . "/Models/register_user_data.php");
 
         $content = ob_get_clean();
 

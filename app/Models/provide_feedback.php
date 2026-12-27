@@ -2,11 +2,11 @@
     declare(strict_types=1);
 
     // PHP Script for Feedback Page
-    requireFile("../app/Config/Database_Connection.php");
-    requireFile('../app/Helpers/sanitize_input_helper.php');
-    requireFile('../app/Filters/validationFilters.php');
-    requireFile('../app/Filters/IsPost.php');
-    requireFile('../app/Filters/csrf.php');
+    requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
+    requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+    requireFile(dirname(__DIR__) . '/Filters/validationFilters.php');
+    requireFile(dirname(__DIR__) . '/Filters/IsPost.php');
+    requireFile(dirname(__DIR__) . '/Filters/csrf.php');
 
     ini_set("display_errors", 0);
 
@@ -61,7 +61,7 @@
     }
     catch(mysqli_sql_exception $e)
     {
-        error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+        error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
         $_SESSION['feedback']['error'] = "Error submitting feedback. Please try again later!";
         header("Location: feedback");
         exit();

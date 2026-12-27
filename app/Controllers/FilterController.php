@@ -13,7 +13,7 @@ class FilterController
     {
         ob_start();
 
-        requireFile("../app/Views/filter.php");
+        requireFile(dirname(__DIR__) . "/Views/filter.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class FilterController
     {
         ob_start();
 
-        requireFile("../app/Models/filter_user_contact.php");
+        requireFile(dirname(__DIR__) . "/Models/filter_user_contact.php");
 
         $content = ob_get_clean();
 

@@ -13,7 +13,7 @@ class DocsController
     {
         ob_start();
 
-        requireFile("../app/Views/docs.php");
+        requireFile(dirname(__DIR__) . "/Views/docs.php");
 
         $content = ob_get_clean();
 

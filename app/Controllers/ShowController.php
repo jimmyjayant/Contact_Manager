@@ -13,7 +13,7 @@ class ShowController
     {
         ob_start();
 
-        requireFile("../app/Views/show.php");
+        requireFile(dirname(__DIR__) . "/Views/show.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class ShowController
     {
         ob_start();
 
-        requireFile("../app/Models/get_user_contacts.php");
+        requireFile(dirname(__DIR__) . "/Models/get_user_contacts.php");
 
         $content = ob_get_clean();
 

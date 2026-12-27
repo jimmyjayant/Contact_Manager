@@ -13,7 +13,7 @@ class SearchController
     {
         ob_start();
 
-        requireFile("../app/Views/search.php");
+        requireFile(dirname(__DIR__) . "/Views/search.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class SearchController
     {
         ob_start();
 
-        requireFile("../app/Models/search_user_contacts.php");
+        requireFile(dirname(__DIR__) . "/Models/search_user_contacts.php");
 
         $content = ob_get_clean();
 

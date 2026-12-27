@@ -14,7 +14,7 @@ class UserController
     {
         ob_start();
         $GLOBALS['deleteID'] = $args['id'];
-        requireFile("../app/Models/delete_user_contact.php");
+        requireFile(dirname(__DIR__) . "/Models/delete_user_contact.php");
 
         $content = ob_get_clean();
 
@@ -31,7 +31,7 @@ class UserController
     {
         ob_start();
         $GLOBALS['editID'] = $args['id'];
-        requireFile("../app/Models/get_particular_user_contact_data.php");
+        requireFile(dirname(__DIR__) . "/Models/get_particular_user_contact_data.php");
 
         $content = ob_get_clean();
 
@@ -48,7 +48,7 @@ class UserController
     {
         ob_start();
 
-        requireFile("../app/Models/get_additional_fields.php");
+        requireFile(dirname(__DIR__) . "/Models/get_additional_fields.php");
 
         $content = ob_get_clean();
 

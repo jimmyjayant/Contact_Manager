@@ -1,12 +1,12 @@
 <?php
-requireFile("../app/Config/Database_Connection.php");
+requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
 
 ini_set("display_errors", 0);
 
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
-requireFile('../app/Filters/IsLoggedIn.php');
-requireFile('../app/Filters/IsPost.php');
+requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
+requireFile(dirname(__DIR__) . '/Filters/IsPost.php');
 
 IsLoggedIn(true);
 
@@ -75,7 +75,7 @@ try
 }
 catch(mysqli_sql_exception $e)
 {
-    error_log($e->getMessage(), 3, "../writable/logs/error_log.txt");
+    error_log($e->getMessage(), 3, dirname(__DIR__, 2) . "/writable/logs/error_log.txt");
     $data['status'] = "error";
     $data['data'] = "Database server unavailable. Please try again later!";
     $data = json_encode($data);

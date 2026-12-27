@@ -1,16 +1,16 @@
 <?php
-requireFile('../app/Helpers/sanitize_input_helper.php');
-requireFile("../app/Filters/validationFilters.php");
-requireFile('../app/Helpers/showValidationError.php');
-requireFile('../app/Helpers/old.php');
+requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+requireFile(dirname(__DIR__) . "/Filters/validationFilters.php");
+requireFile(dirname(__DIR__) . '/Helpers/showValidationError.php');
+requireFile(dirname(__DIR__) . '/Helpers/old.php');
 
 $GLOBALS['css'] = ["css/form.css", "css/edit.css"];
 
 $GLOBALS['js'] = ["script/edit.js", "script/dropCustomElement.js", "script/add.js"];
 
-requireFile('../app/Views/headerandnavbar.php');
+requireFile(dirname(__DIR__) . '/Views/headerandnavbar.php');
 
-requireFile('../app/Filters/IsLoggedIn.php');
+requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
 
 IsLoggedIn(false);
 
@@ -287,5 +287,5 @@ echo $customInputElement;
     get_custom_elements();
 </script>
 
-<?php requireFile('../app/Views/footer.php'); ?>
+<?php requireFile(dirname(__DIR__) . '/Views/footer.php'); ?>
 <?php unset($_SESSION['edit']['formData']); ?>

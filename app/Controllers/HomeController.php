@@ -3,7 +3,6 @@ declare(strict_types=1);
 
 namespace App\Controllers;
 
-
 use GuzzleHttp\Psr7\Response;
 use GuzzleHttp\Psr7\Utils;
 
@@ -14,7 +13,7 @@ class HomeController
     {
         ob_start();
 
-        requireFile("../app/Views/index.php");
+        requireFile(dirname(__DIR__) . "/Views/index.php");
 
         $content = ob_get_clean();
 
@@ -27,5 +26,4 @@ class HomeController
         return $response;
     }
 }
-
 ?>

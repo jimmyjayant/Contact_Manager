@@ -13,7 +13,7 @@ class EditController
     {
         ob_start();
 
-        requireFile("../app/Views/edit.php");
+        requireFile(dirname(__DIR__) . "/Views/edit.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class EditController
     {
         ob_start();
 
-        requireFile("../app/Models/edit_user_contact.php");
+        requireFile(dirname(__DIR__) . "/Models/edit_user_contact.php");
 
         $content = ob_get_clean();
 

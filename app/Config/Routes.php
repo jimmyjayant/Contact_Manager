@@ -7,10 +7,10 @@ function requireFile(string $pathToFile)
     if(!file_exists($pathToFile))
     {
         $errorMsg = "File is not present at " . $pathToFile;
-        error_log($errorMsg, 3, "../writable/logs/file_error_log.txt");
+        error_log($errorMsg, 3, dirname(__DIR__, 2) . "/writable/logs/file_error_log.txt");
         // Send 404 status header
         http_response_code(503);
-        require_once '../app/Views/503.php';
+        require_once dirname(__DIR__) . '/Views/503.php';
         exit();
     }
     else
@@ -22,10 +22,10 @@ function requireFile(string $pathToFile)
 
 
 // Include composer autoloader
-requireFile("../vendor/autoload.php");
+requireFile(dirname(__DIR__, 2) . "/vendor/autoload.php");
 
 // Include the session file
-requireFile('../app/Views/sessionstart.php');
+requireFile(dirname(__DIR__) . '/Views/sessionstart.php');
 
 
 

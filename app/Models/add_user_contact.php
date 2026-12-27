@@ -1,10 +1,10 @@
 <?php
-    requireFile("../app/Config/Database_Connection.php");
-    requireFile('../app/Helpers/sanitize_input_helper.php');
-    requireFile("../app/Filters/validationFilters.php");
-    requireFile('../app/Filters/IsLoggedIn.php');
-    requireFile('../app/Filters/IsPost.php');
-    requireFile('../app/Filters/csrf.php');
+    requireFile(dirname(__DIR__) . "/Config/Database_Connection.php");
+    requireFile(dirname(__DIR__) . '/Helpers/sanitize_input_helper.php');
+    requireFile(dirname(__DIR__) . "/Filters/validationFilters.php");
+    requireFile(dirname(__DIR__) . '/Filters/IsLoggedIn.php');
+    requireFile(dirname(__DIR__) . '/Filters/IsPost.php');
+    requireFile(dirname(__DIR__) . '/Filters/csrf.php');
 
     ini_set("display_errors", 0);
 

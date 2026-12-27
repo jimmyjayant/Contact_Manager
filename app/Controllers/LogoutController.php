@@ -13,7 +13,7 @@ class LogoutController
     {
         ob_start();
 
-        requireFile("../app/Views/logout.php");
+        requireFile(dirname(__DIR__) . "/Views/logout.php");
 
         $content = ob_get_clean();
 
@@ -30,7 +30,7 @@ class LogoutController
     {
         ob_start();
 
-        requireFile("../app/Models/logout_user.php");
+        requireFile(dirname(__DIR__) . "/Models/logout_user.php");
 
         $content = ob_get_clean();
 

@@ -13,7 +13,7 @@ class DashboardController
     {
         ob_start();
 
-        requireFile("../app/Views/dashboard.php");
+        requireFile(dirname(__DIR__) . "/Views/dashboard.php");
 
         $content = ob_get_clean();
 
